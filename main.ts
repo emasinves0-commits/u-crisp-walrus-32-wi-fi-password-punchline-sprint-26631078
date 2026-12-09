@@ -2,13 +2,13 @@
 // The line was picked by a candidate funnel (multi-model generation,
 // lexicographic scoring against the judge brief, then head-to-head duels
 // with the house judge model in both orders). The winning angle: the
-// login itself betrays the secret — a phone that silently auto-joins a
-// network it was never supposed to know.
+// router's password-history rule quietly turns it into the one witness
+// who has watched your whole personality arc.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "Our neighbour's Wi-Fi password is 'GetYourOwn' — I know because my phone joins it whenever ours drops.";
+  "The new password can't match my last five, so the router now knows my entire personality arc.";
 
 // The gate accepts 1..140 UTF-8 characters; refuse anything outside it
 // so a bad edit fails loudly here instead of silently at grading.
