@@ -18,11 +18,11 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 // The punchline itself. The joke turns on password-history rules:
-// a router that forbids reusing recent passwords rejects a fresh
-// start for resembling every fresh start before it, so the history
-// check doubles as a verdict on the person renaming it.
+// a router that forbids reusing the last five passwords holds a
+// five-chapter record of whoever kept renaming it, and the history
+// check then refuses the next chapter too.
 const ENTRY: string =
-  'The router rejected "NewChapter1!" — too similar to my last five new chapters.';
+  "My new password can't match my last five, so the router knows my entire personality arc — and just rejected the sequel.";
 
 // Gate limits for a valid sprint entry, expressed once so the
 // validator, the error messages, and future edits stay in sync.
